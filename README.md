@@ -21,7 +21,7 @@
 
 ###
 
-<p data-importer="text" align="left">My name  is Sergio I'm a programming student. I started with the Python programming language. My vision for the future is to learn Kotlin, Swift and C++ or C#. I like the development of video games. Development of tools that can be used for the day and productivity.</p>
+<p data-importer="text" align="left">My name  is Sergio I'm a programming student. I started this year as software Engineer. My vision for the future is to learn Kotlin, Swift and C++ or C#. I like the development of video games. Development of tools that can be used for the day and productivity.</p>
 
 ###
 
